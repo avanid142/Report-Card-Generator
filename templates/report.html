@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report Card</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+{% if student %}
+
+<div class="report-container">
+
+    <h1 class="title">🎓 STUDENT REPORT CARD</h1>
+
+    <div class="info-box">
+        <p><b>Name:</b> {{ student['name'] }}</p>
+        <p><b>Roll No:</b> {{ student['roll'] }}</p>
+        <p><b>College:</b> {{ student['college'] }}</p>
+        <p><b>Department:</b> {{ student['department'] }}</p>
+    </div>
+
+    <table class="report-table">
+        <tr>
+            <th>Subject</th>
+            <th>Marks</th>
+            <th>Grade</th>
+        </tr>
+
+        {% for mark in marks %}
+        <tr>
+            <td>{{ mark['subject_name'] }}</td>
+            <td>{{ mark['score'] }}</td>
+            <td>{{ grade_calc(mark['score']) }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <div class="summary">
+        <p>Total: {{ student['total'] }}</p>
+        <p>Average: {{ student['average'] }}</p>
+        <p class="final-grade">Final Grade: {{ student['grade'] }}</p>
+    </div>
+
+    <div style="text-align:center; margin-top:20px;">
+        <a href="/" class="btn">Back to Home</a>
+    </div>
+
+</div>
+
+{% endif %}
+
+</body>
+</html>

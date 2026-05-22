@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Student</title>
+   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="form-container">
+
+<h2 style="text-align:center;">🎓 Student Report Entry</h2>
+<p style="text-align:center;">Enter academic details</p>
+
+<form method="POST">
+
+<div class="student-details-grid">
+    <input type="text" name="college" placeholder="College Name" required>
+    <input type="text" name="department" placeholder="Department" required>
+    <input type="text" name="name" placeholder="Student Name" required>
+    <input type="text" name="roll" placeholder="Roll Number" required>
+</div>
+
+<h3>📚 Subjects & Marks</h3>
+
+
+
+<div class="subject-grid">
+
+<div class="row">
+    <input type="text" name="sub1" placeholder="Subject 1" required>
+    <input type="number" name="mark1" placeholder="Marks" required>
+</div>
+
+<div class="row">
+    <input type="text" name="sub2" placeholder="Subject 2" required>
+    <input type="number" name="mark2" placeholder="Marks" required>
+</div>
+
+<div class="row">
+    <input type="text" name="sub3" placeholder="Subject 3" required>
+    <input type="number" name="mark3" placeholder="Marks" required>
+</div>
+
+<div class="row">
+    <input type="text" name="sub4" placeholder="Subject 4" required>
+    <input type="number" name="mark4" placeholder="Marks" required>
+</div>
+
+<div class="row">
+    <input type="text" name="sub5" placeholder="Subject 5" required>
+    <input type="number" name="mark5" placeholder="Marks" required>
+</div>
+
+<div class="row">
+    <input type="text" name="sub6" placeholder="Subject 6" required>
+    <input type="number" name="mark6" placeholder="Marks" required>
+</div>
+
+</div>
+<button class="btn" type="submit">Generate Report</button>
+
+</form>
+</div>
+
+</body>
+</html>
