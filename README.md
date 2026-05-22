@@ -167,7 +167,8 @@ The application includes:
 
 ---
 
-# Developed for college project
+# 
+Developed for college project
 
 ---
 
